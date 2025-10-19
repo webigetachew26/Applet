@@ -9,7 +9,7 @@ import java.awt.Graphics;
 
         private Thread thread;
         private int x = 0;                    // x-position of the text
-        private String name = "YourName";     // Replace with your actual name
+        private String name = "Webi Getachew";     // Replace with your actual name
         private int step = 5;                 // Movement step in pixels
         private boolean running = false;
 
